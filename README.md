@@ -1,1 +1,19 @@
 # Mobile-Architect-and-Programming
+
+#Briefly summarize the requirements and goals of the app you developed. What user needs was this app designed to address?
+The goal of this app was to develop and launch a fully functional mobile application that tracks items in a warehouse and incorporates features such as a database for holding persistent user information, a screen for logging in, a screen to display inventory items, the ability to add and remove items, the ability to edit the item quantities, and a notification feature to alert users of low stock.
+
+#What screens and features were necessary to support user needs and produce a user-centered UI for the app? How did your UI designs keep users in mind? Why were your designs successful?
+All of the features listed above were detrimental to this app's success. The UI I designed was created by considering industry best practices, Apple and Android's design guidelines, and prior user reasearch and needs which all focused on providing utility to the user. The design was a success as it allowed for intuitive interaction to keep user-frustration low, efficeint user-flow for effective navigation, and interface constraints to prevent erroneous user actions.
+
+#How did you approach the process of coding your app? What techniques or strategies did you use? How could those techniques or strategies be applied in the future?
+I began by planning and designing code and class structures with clear separations of concern and limited interactivity to prevent errors, memory leaks, and code clutteredness. A few strategies I employed was continuous integration of code and classes, rapid unit testing, and referring back to proposal and design documents for decisions and reassurance. I can continue to use these strategies by ensuring I create unqiue solutions that pertain to user and business needs.
+
+#How did you test to ensure your code was functional? Why is this process important, and what did it reveal?
+I used a combination of functional testing such as unit testing and integration testing to ensure each class and code snippet worked as they were suppose to while ensuring their interactions were error-free and contained. This process is extremely important as it limits the amount of bugs and crashes while ensuring we offer functional solutions to our users. Through this testing I uncovered various issues such as LiveData elements not being properly sent to the adapter class and ensuring db queries returned useful information.
+
+#Consider the full app design and development process from initial planning to finalization. Where did you have to innovate to overcome a challenge?
+I believe the number one stage of development that I faced the most challenges was during the actual development of code for this application. For instanace, I was confused on how to properly use background threads to run queries, utilize the recycler view alongside its helper objects to display invenotry items, and control the activities to ensure a smooth and seamless experience for my users. I read forums online, consulted with peers, and read plenty of documentation to grow my confidence and deliver a functional app.
+
+#In what specific component of your mobile app were you particularly successful in demonstrating your knowledge, skills, and experience?
+I believe my entire application displayed a successful attempt of creating an application while adhering to industry best practices, my personal experiences, and business goals. However, the grid screen which displayed all of the inventory items into a vertical linear layout where users could scroll the list to view all of their items, edit items, and remove or add items was the most succesful app component. This activity was the nucleus of my app and provided the most funtionality and business solutions. It also enveloped about 75% of my coding effort as it took longer to research, test, and debug.
